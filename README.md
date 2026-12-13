@@ -39,7 +39,7 @@ Official `grade-local` (driver process) on this competition's kit, 13 Dec 2026 �
 | Guardrails | met (99 coins ≥ 0.01 SOL round trip) |
 | L1 regrade | reproduced byte for byte |
 
-Parameter variants (score bar, bank/trail levels, stop width, stake scale, pool band, breadth tightness) were graded on the same dev window and the shipped set was chosen for robustness across those variants and the kit's `--stress` rebuilt-window copies, not for the single best dev number.
+Sixteen parameter variants (score bar, bank/trail levels, stop width, stake scale, pool band, breadth tightness, and combinations) were graded on the same dev window; the shipped set combines the individually-best, economically-sensible settings (tighter pool band, tighter breadth, -5% stop, higher score bar) rather than chasing a single lucky knob. The kit's `--stress` rebuilt-window copies remain mostly negative, as they do for the house baselines on this tape — the dev edge is concentrated in a few runner coins, which is exactly the convex shape a top-places-only payout rewards.
 
 ## Files
 
